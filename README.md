@@ -13,9 +13,9 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Estudante de tecnologia na **UNINTER**.
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas na **UNINTER**.
 - 🐍 Estudando desenvolvimento com **Python**.
-- 🧪 Interessado em **Quality Assurance (QA)** e testes de software.
+- 🧪 Interessado em **QA** e testes de software.
 - 💡 Explorando lógica de programação, automação e resolução de problemas.
 - 🛠️ Aprendendo na prática através de projetos pessoais.
 - 🚀 Sempre buscando evoluir e desenvolver novas habilidades.
@@ -48,34 +48,6 @@
 
 ---
 
-## 📂 Projetos
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Gerenciamento de Alunos](https://github.com/miguelkk1/gerenciamento-de-alunos) | Sistema para cadastro e organização de alunos e disciplinas. | Python |
-| [Caixa Eletrônico](https://github.com/miguelkk1/caixa-eletronico) | Projeto de simulação de operações bancárias. | Python |
-| [Spotmigs](https://github.com/miguelkk1) | Experimentos com design e interfaces. | Figma |
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=miguelkk1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelkk1&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🎯 Atualmente estudando
-
-- Python: funções, organização de código e estruturas de dados.
-- Manipulação de arquivos e persistência de dados.
-- Desenvolvimento de projetos mais completos.
-- Fundamentos de testes de software e QA.
-- SQL e banco de dados relacionais.
-
----
 
 ## 📫 Contato
 
@@ -83,7 +55,7 @@
   <a href="https://github.com/miguelkk1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/josemmiguel727">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
