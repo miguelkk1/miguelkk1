@@ -2,7 +2,7 @@
 <h1 align="center">Olá, eu sou o José Miguel! 👋</h1>
 
 <h3 align="center">
-  Desenvolvedor em formação | Python | QA & Software Testing
+Python | QA & Software Testing
 </h3>
 
 <p align="center">
